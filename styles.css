@@ -1,0 +1,96 @@
+/* General styles */
+body {
+  background-image: url(2.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+
+}
+.all-browsers {
+  margin: 0;
+  padding: 5px;
+  background-color: lightgray;
+}
+
+.all-browsers > h1, .browser {
+  margin: 10px;
+  padding: 5px;
+}
+
+.browser {
+  background: white;
+}
+
+.browser > h2, p {
+  margin: 4px;
+  font-size: 90%;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+  direction: ltr;
+  unicode-bidi: bidi-override;
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  width: 300px;
+  height: auto;
+  opacity: 0.5;
+  position: flex;
+}
+
+/* Table styles */
+table {
+  font-family: Arial, sans-serif;
+  border-collapse: collapse;
+  border: 3px solid #dddddd;
+  width: 100%;
+}
+
+th, td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 15px;
+  border: 3px solid #dddddd;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+/* Ordered list styles */
+ol li {
+  background: #78becf;
+  color: darkred;
+  padding: 5px;
+  margin-left: 30px;
+  list-style-type: upper-alpha;
+  list-style-position: outside;
+  list-style-image: none;
+  list-style: decimal-leading-zero;
+}
+
+ol.a {
+  margin: 20px;
+  padding: 10px;
+  background-color: lightgray;
+  width: 200px;
+}
+
+/* Link styles */
+a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: red;
+}
